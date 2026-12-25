@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "angular-drag-and-drop-lists-spiria": "latest",
-    "axios": "^0.18.0",
+    "axios": "^0.36.0",
     "classnames": "^2.2.6",
     "csstype": "2.6.17",
     "moment": "^2.24.0",
